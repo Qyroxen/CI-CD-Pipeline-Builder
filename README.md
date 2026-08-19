@@ -23,12 +23,12 @@ Every developer needs ci/cd pipeline builder — but existing tools are either t
 
 ## Features
 
-- **Pipeline template generation** — Pipeline template generation
-- **Multi-platform support** — Multi-platform support
-- **Secret management** — Secret management
-- **Parallel execution** — Parallel execution
-- **Rollback capabilities** — Rollback capabilities
-- **Integration with popular services** — Integration with popular services
+- Pipeline template generation
+- Multi-platform support
+- Secret management
+- Parallel execution
+- Rollback capabilities
+- Integration with popular services
 
 ## Quick Start
 
