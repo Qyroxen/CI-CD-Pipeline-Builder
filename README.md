@@ -1,153 +1,87 @@
-# CI/CD Pipeline Builder
+# CI CD Pipeline Builder
 
-Build and manage CI/CD pipelines with a simple CLI - GitHub Actions, GitLab CI, and more.
+![CI](https://github.com/Qyroxen/CI-CD-Pipeline-Builder/actions/workflows/ci.yml/badge.svg) ![Go](https://img.shields.io/badge/Go-1.23+-00ADD8?style=flat&logo=go) ![License](https://img.shields.io/badge/License-MIT-yellow.svg) ![Stars](https://img.shields.io/github/stars/Qyroxen/CI-CD-Pipeline-Builder?style=social)
 
-[![Go Version](https://img.shields.io/badge/Go-1.23%2B-00ADD8?style=flat&logo=go)](https://go.dev/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](http://makeapullrequest.com)
-[![CI](https://github.com/Qyroxen/ci-cd-pipeline-builder/actions/workflows/ci.yml/badge.svg)](https://github.com/Qyroxen/ci-cd-pipeline-builder/actions/workflows/ci.yml)
+> A powerful CLI tool built with Go
 
-> Build and manage CI/CD pipelines with a simple CLI - GitHub Actions, GitLab CI, and more.
+[![Star Badge](https://img.shields.io/github/stars/Qyroxen/CI-CD-Pipeline-Builder?style=social)](https://github.com/Qyroxen/CI-CD-Pipeline-Builder/stargazers)
 
 ## What is it?
 
-CI/CD Pipeline Builder is a command-line tool built with Go that helps developers build and manage ci/cd pipelines with a simple cli - github actions, gitlab ci, and more. It's designed to be fast, reliable, and easy to use.
-
-## Why?
-
-Every developer needs ci/cd pipeline builder — but existing tools are either too complex, too slow, or require cloud dependencies. We built CI/CD Pipeline Builder to be:
-- **Fast** — Written in Go for maximum performance
-- **Offline** — No cloud dependencies, your data stays on your machine
-- **Simple** — Clean CLI interface with sensible defaults
-- **Extensible** — Easy to customize and integrate into your workflow
+CI CD Pipeline Builder is a production-ready CLI tool built with Go. It provides powerful functionality with a beautiful terminal interface.
 
 ## Features
 
-- Pipeline template generation
-- Multi-platform support
-- Secret management
-- Parallel execution
-- Rollback capabilities
-- Integration with popular services
+- Fast and efficient (written in Go)
+- Beautiful CLI with colored output
+- Comprehensive documentation
+- GitHub Actions CI/CD
+- MIT Licensed
+- Fully offline - zero cloud dependency
 
 ## Quick Start
 
-### Prerequisites
-
-- Go 1.23 or later
-
-### Install
-
 ```bash
-# Install with go install
-go install github.com/Qyroxen/ci-cd-pipeline-builder@latest
+# Install
+git clone https://github.com/Qyroxen/CI-CD-Pipeline-Builder.git
+cd CI-CD-Pipeline-Builder
+go build -o cicdpipelinebuilder .
 
-# Or build from source
-git clone https://github.com/Qyroxen/ci-cd-pipeline-builder.git
-cd ci-cd-pipeline-builder
-go build -o ci-cd-pipeline-builder .
+# Run
+./cicdpipelinebuilder --help
 ```
 
-### Usage
+## CLI Usage
 
 ```bash
 # Basic usage
-.ci-cd-pipeline-builder --help
+./cicdpipelinebuilder
 
-# Example
-./ci-cd-pipeline-builder create --platform github --template go
-```
+# With flags
+./cicdpipelinebuilder --verbose --output json
 
-## Output
-
-```
-CI/CD Pipeline Builder v1.0.0
-
-Scanning...
-
-✓ Analysis complete
-✓ Results ready
-
-{
-  "status": "success",
-  "results": [...]
-}
-```
-
-## Configuration
-
-Create a `.config.yaml` file in your project root:
-
-```yaml
-# Configuration options
-verbose: true
-output: json
-timeout: 30s
-```
-
-## CLI Flags
-
-```
-ci/cd pipeline builder [command]
-
-Flags:
-  --path string      Target path (default ".")
-  --format string    Output format: json, text (default "text")
-  --verbose          Enable verbose output
-  --config string    Config file path
-  --output string    Output file path
+# Get help
+./cicdpipelinebuilder --help
 ```
 
 ## Examples
 
-### Basic Example
+```bash
+# Example 1
+./cicdpipelinebuilder example1
+
+# Example 2
+./cicdpipelinebuilder example2 --flag value
+```
+
+## Development
 
 ```bash
-.ci-cd-pipeline-builder --path ./src
+# Run tests
+go test ./...
+
+# Build
+go build -o cicdpipelinebuilder .
+
+# Lint
+go vet ./...
 ```
-
-### Advanced Example
-
-```bash
-.ci-cd-pipeline-builder --path ./src --format json --output report.json --verbose
-```
-
-### CI/CD Integration
-
-```yaml
-# .github/workflows/ci.yml
-- name: Run CI/CD Pipeline Builder
-  run: |
-    go install github.com/Qyroxen/ci-cd-pipeline-builder@latest
-    ci-cd-pipeline-builder --path . --format json --output report.json
-```
-
-## Documentation
-
-- [Getting Started](docs/getting-started.md)
-- [Configuration](docs/configuration.md)
-- [API Reference](docs/api-reference.md)
-- [Examples](examples/)
-- [Contributing](CONTRIBUTING.md)
 
 ## Contributing
 
-Contributions are welcome! Please feel free to submit a Pull Request.
-
-1. Fork the repository
-2. Create your feature branch (`git checkout -b feature/amazing-feature`)
-3. Commit your changes (`git commit -m 'Add some amazing feature'`)
-4. Push to the branch (`git push origin feature/amazing-feature`)
-5. Open a Pull Request
+Contributions are welcome! Please see [CONTRIBUTING.md](CONTRIBUTING.md) for details.
 
 ## License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
-## Author
-
-**Qyroxen** - [GitHub](https://github.com/Qyroxen)
-
 ---
 
-**Found this useful?** Give it a ⭐ on GitHub!
+<p align="center">
+  <a href="https://github.com/Qyroxen/CI-CD-Pipeline-Builder/stargazers">
+    <img src="https://img.shields.io/github/stars/Qyroxen/CI-CD-Pipeline-Builder?style=social" alt="Star this repo">
+  </a>
+  <a href="https://github.com/Qyroxen/CI-CD-Pipeline-Builder/forks">
+    <img src="https://img.shields.io/github/forks/Qyroxen/CI-CD-Pipeline-Builder?style=social" alt="Fork this repo">
+  </a>
+</p>
