@@ -6,7 +6,7 @@ Thank you for your interest in contributing! 🎉
 
 ### 1. Fork the Repository
 ```bash
-git clone https://github.com/Qyroxen/CI-CD-Pipeline-Builder.git
+git clone https://github.com/AetherCodeHQ/CI-CD-Pipeline-Builder.git
 cd CI-CD-Pipeline-Builder
 ```
 
